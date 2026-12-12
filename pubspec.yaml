@@ -1,0 +1,11 @@
+name: tirage590
+publish_to: none
+version: 2.0.0+2
+environment:
+  sdk: ^3.5.0
+dependencies:
+  flutter: {sdk: flutter}
+  shared_preferences: ^2.3.2
+  url_launcher: ^6.3.0
+flutter:
+  uses-material-design: true
